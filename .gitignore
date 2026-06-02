@@ -1,0 +1,13 @@
+# Excluir carpetas de compilación de .NET
+bin/
+obj/
+
+# Excluir dependencias de Node/React
+node_modules/
+dist/
+
+# Archivos de configuración local y ambiente
+.env
+.env.local
+.vscode/
+*.user
